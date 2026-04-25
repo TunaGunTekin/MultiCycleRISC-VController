@@ -1,0 +1,187 @@
+m255
+K4
+z2
+Z0 !s12c _opt1
+Z1 !s99 nomlopt
+Z2 !s12c _opt
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R2
+R1
+!s11f vlog 2025.2 2025.05, May 31 2025
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z3 d/home/tuna/Documents/ELE432FPGA/PreliminaryWork2
+T_opt
+!i145 1
+!i144 0
+!s110 1777130672
+VoO=0QKWWXY99M6geeVN>02
+Z4 04 9 4 work testbench fast 0
+=1-046c59052a94-69ecdcb0-79903-3806
+R1
+Z5 !s12f OEM100
+Z6 !s12b OEM100
+Z7 !s124 OEM10U5 
+Z8 !s135 nogc
+o-quiet -auto_acc_if_foreign -work work
+Z9 tCvgOpt 0
+n@_opt
+Z10 OL;O;2025.2;82
+R3
+T_opt1
+!i145 1
+!i144 0
+!s110 1777131762
+VhPnMYN9_:?hTn7^R`1Ea70
+R4
+=1-046c59052a94-69ece0f2-ac8c6-54fe
+R1
+R5
+R6
+R7
+R8
+o-quiet -auto_acc_if_foreign -work work +acc
+R9
+n@_opt1
+R10
+valudec
+2/home/tuna/Documents/ELE432FPGA/Homework2/aludec.sv
+Z11 DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
+Z12 !s110 1777130666
+!i10b 1
+!s100 DDziOD2P;GORSnW8HKhI63
+IaWCdS3iZF4<aLOXR@Xb2=3
+S1
+Z13 d/home/tuna/Documents/ELE432FPGA/Homework2
+w1777130656
+8/home/tuna/Documents/ELE432FPGA/Homework2/aludec.sv
+F/home/tuna/Documents/ELE432FPGA/Homework2/aludec.sv
+!i122 57
+L0 3 26
+Z14 VDg1SIo80bB@j0V0VzS_@n1
+Z15 OL;L;2025.2;82
+r1
+!s85 0
+31
+Z16 !s108 1777130666.000000
+!s107 /home/tuna/Documents/ELE432FPGA/Homework2/aludec.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|/home/tuna/Documents/ELE432FPGA/Homework2/aludec.sv|
+!i113 0
+Z17 o-work work -sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R9
+vcontroller
+2/home/tuna/Documents/ELE432FPGA/Homework2/controller.sv
+R11
+R12
+!i10b 1
+!s100 d0UAa<=`?d>;e=RkbKjMR3
+IZK8an9@=dBk^?`=ff6A6a1
+S1
+R13
+w1777129928
+8/home/tuna/Documents/ELE432FPGA/Homework2/controller.sv
+F/home/tuna/Documents/ELE432FPGA/Homework2/controller.sv
+!i122 58
+L0 3 50
+R14
+R15
+r1
+!s85 0
+31
+R16
+!s107 /home/tuna/Documents/ELE432FPGA/Homework2/controller.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|/home/tuna/Documents/ELE432FPGA/Homework2/controller.sv|
+!i113 0
+R17
+R9
+vcontroller_main_fsm
+2/home/tuna/Documents/ELE432FPGA/Homework2/controller_main_fsm.sv
+R11
+R12
+!i10b 1
+!s100 1SWZHj0ZHoboz<A;JTHl<1
+IlDA>m4FdLAIm[NmXV[C]63
+S1
+R13
+w1777036351
+8/home/tuna/Documents/ELE432FPGA/Homework2/controller_main_fsm.sv
+F/home/tuna/Documents/ELE432FPGA/Homework2/controller_main_fsm.sv
+!i122 59
+L0 3 151
+R14
+R15
+r1
+!s85 0
+31
+R16
+!s107 /home/tuna/Documents/ELE432FPGA/Homework2/controller_main_fsm.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|/home/tuna/Documents/ELE432FPGA/Homework2/controller_main_fsm.sv|
+!i113 0
+R17
+R9
+vinstrdec
+2/home/tuna/Documents/ELE432FPGA/Homework2/instrdev.sv
+R11
+R12
+!i10b 1
+!s100 h7i_LI@0^M;8gC<C3dCHU1
+I=Eb1LlUcKU^9KOg]]cHjf3
+S1
+R13
+w1777035344
+8/home/tuna/Documents/ELE432FPGA/Homework2/instrdev.sv
+F/home/tuna/Documents/ELE432FPGA/Homework2/instrdev.sv
+!i122 60
+L0 3 17
+R14
+R15
+r1
+!s85 0
+31
+R16
+!s107 /home/tuna/Documents/ELE432FPGA/Homework2/instrdev.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|/home/tuna/Documents/ELE432FPGA/Homework2/instrdev.sv|
+!i113 0
+R17
+R9
+vtestbench
+2/home/tuna/Documents/ELE432FPGA/Homework2/ELE432_controller_testbenchsv_14-04-2026.sv
+R11
+R12
+!i10b 1
+!s100 >H`IT0j0cf4912LTzi0O[0
+INaE0jb_FU5zR:OZOJc`zB3
+S1
+R13
+w1777036022
+8/home/tuna/Documents/ELE432FPGA/Homework2/ELE432_controller_testbenchsv_14-04-2026.sv
+F/home/tuna/Documents/ELE432FPGA/Homework2/ELE432_controller_testbenchsv_14-04-2026.sv
+!i122 61
+L0 8 80
+R14
+R15
+r1
+!s85 0
+31
+R16
+!s107 /home/tuna/Documents/ELE432FPGA/Homework2/ELE432_controller_testbenchsv_14-04-2026.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|/home/tuna/Documents/ELE432FPGA/Homework2/ELE432_controller_testbenchsv_14-04-2026.sv|
+!i113 0
+R17
+R9

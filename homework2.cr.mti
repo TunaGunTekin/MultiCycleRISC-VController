@@ -1,0 +1,33 @@
+/home/tuna/Documents/ELE432FPGA/Homework2/controller_main_fsm.sv {1 {vlog -work work -vopt -sv -stats=none /home/tuna/Documents/ELE432FPGA/Homework2/controller_main_fsm.sv
+Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+** Note: (vlog-220) '/home/tuna/Documents/ELE432FPGA/Homework2/homework2.mpf' is used as the ini file.
+-- Compiling module controller_main_fsm
+
+Top level modules:
+	controller_main_fsm
+
+} {} {}} /home/tuna/Documents/ELE432FPGA/Homework2/ELE432_controller_testbenchsv_14-04-2026.sv {1 {vlog -work work -vopt -sv -stats=none /home/tuna/Documents/ELE432FPGA/Homework2/ELE432_controller_testbenchsv_14-04-2026.sv
+Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+** Note: (vlog-220) '/home/tuna/Documents/ELE432FPGA/Homework2/homework2.mpf' is used as the ini file.
+-- Compiling module testbench
+
+Top level modules:
+	testbench
+
+} {} {}} /home/tuna/Documents/ELE432FPGA/Homework2/instrdev.sv {1 {vlog -work work -vopt -sv -stats=none /home/tuna/Documents/ELE432FPGA/Homework2/instrdev.sv
+Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+** Note: (vlog-220) '/home/tuna/Documents/ELE432FPGA/Homework2/homework2.mpf' is used as the ini file.
+-- Compiling module instrdec
+
+Top level modules:
+	instrdec
+
+} {} {}} /home/tuna/Documents/ELE432FPGA/Homework2/controller.sv {1 {vlog -work work -vopt -sv -stats=none /home/tuna/Documents/ELE432FPGA/Homework2/controller.sv
+Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+** Note: (vlog-220) '/home/tuna/Documents/ELE432FPGA/Homework2/homework2.mpf' is used as the ini file.
+-- Compiling module controller
+
+Top level modules:
+	controller
+
+} {} {}}
