@@ -5,6 +5,10 @@ Z0 !s12c _opt1
 Z1 !s99 nomlopt
 Z2 !s12c _opt
 R1
+R0
+R1
+R2
+R1
 R2
 R1
 R2
@@ -30,10 +34,10 @@ Z3 d/home/tuna/Documents/ELE432FPGA/PreliminaryWork2
 T_opt
 !i145 1
 !i144 0
-!s110 1777130672
-VoO=0QKWWXY99M6geeVN>02
+!s110 1777462356
+Vnl2zbnQPlVaBXO:Yi^hR53
 Z4 04 9 4 work testbench fast 0
-=1-046c59052a94-69ecdcb0-79903-3806
+=1-046c59052a94-69f1ec54-8647d-2153
 R1
 Z5 !s12f OEM100
 Z6 !s12b OEM100
@@ -47,10 +51,10 @@ R3
 T_opt1
 !i145 1
 !i144 0
-!s110 1777131762
-VhPnMYN9_:?hTn7^R`1Ea70
+!s110 1777462500
+V5ZgNWUGX>3<_[PYT6HRBG2
 R4
-=1-046c59052a94-69ece0f2-ac8c6-54fe
+=1-046c59052a94-69f1ece4-7fdc5-26a0
 R1
 R5
 R6
@@ -63,23 +67,23 @@ R10
 valudec
 2/home/tuna/Documents/ELE432FPGA/Homework2/aludec.sv
 Z11 DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
-Z12 !s110 1777130666
+Z12 !s110 1777462347
 !i10b 1
-!s100 DDziOD2P;GORSnW8HKhI63
-IaWCdS3iZF4<aLOXR@Xb2=3
+!s100 YFdR8Z6TXTe3RnT@5CYEJ0
+IKZ8XeOVASU21`@k:U43zA2
 S1
 Z13 d/home/tuna/Documents/ELE432FPGA/Homework2
-w1777130656
+w1777461964
 8/home/tuna/Documents/ELE432FPGA/Homework2/aludec.sv
 F/home/tuna/Documents/ELE432FPGA/Homework2/aludec.sv
-!i122 57
-L0 3 26
+!i122 62
+L0 3 25
 Z14 VDg1SIo80bB@j0V0VzS_@n1
 Z15 OL;L;2025.2;82
 r1
 !s85 0
 31
-Z16 !s108 1777130666.000000
+Z16 !s108 1777462347.000000
 !s107 /home/tuna/Documents/ELE432FPGA/Homework2/aludec.sv|
 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|/home/tuna/Documents/ELE432FPGA/Homework2/aludec.sv|
 !i113 0
@@ -97,7 +101,7 @@ R13
 w1777129928
 8/home/tuna/Documents/ELE432FPGA/Homework2/controller.sv
 F/home/tuna/Documents/ELE432FPGA/Homework2/controller.sv
-!i122 58
+!i122 63
 L0 3 50
 R14
 R15
@@ -122,7 +126,7 @@ R13
 w1777036351
 8/home/tuna/Documents/ELE432FPGA/Homework2/controller_main_fsm.sv
 F/home/tuna/Documents/ELE432FPGA/Homework2/controller_main_fsm.sv
-!i122 59
+!i122 64
 L0 3 151
 R14
 R15
@@ -147,7 +151,7 @@ R13
 w1777035344
 8/home/tuna/Documents/ELE432FPGA/Homework2/instrdev.sv
 F/home/tuna/Documents/ELE432FPGA/Homework2/instrdev.sv
-!i122 60
+!i122 65
 L0 3 17
 R14
 R15
@@ -172,7 +176,7 @@ R13
 w1777036022
 8/home/tuna/Documents/ELE432FPGA/Homework2/ELE432_controller_testbenchsv_14-04-2026.sv
 F/home/tuna/Documents/ELE432FPGA/Homework2/ELE432_controller_testbenchsv_14-04-2026.sv
-!i122 61
+!i122 66
 L0 8 80
 R14
 R15
